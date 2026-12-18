@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<title>{{ Name }} - Колонизаторы</title>
+				<link rel="stylesheet" href="/connection/ColonizersWiki/style.css">
+</head>
+	<body>
+		<header>
+			<div class="logo">Колонизаторы Вики</div>
+			<nav>
+				<a href="/connection/ColonizersWiki/index.html">Главная</a>
+				<a href="/connection/wiki/cards">Карточки</a>
+				<a href="/connection/ColonizersWiki/rules.html">Правила</a>
+			</nav>
+			<div class="search-bar">
+				
+        </div>
+		</header>
+
+		<main>
+			<div class="card-detail-container">
+				<div class="card-detail-img" style="background-color: {{ Color }};"></div>
+				<div class="card-detail-info">
+					<h1>{{ Name }}</h1>
+					<p class="card-description">{{ Description }}</p>
+
+					<!-- Дополнительная информация (можно потом тянуть из БД) -->
+					<div class="card-stats">
+						<h3>Характеристики ресурса</h3>
+						<ul>
+							<li>
+								<strong>Тип:</strong> {{ Type }}
+							</li>
+							<li>
+								<strong>Использование:</strong> {{ Usage }}
+							</li>
+							<li>
+								<strong>Частота добычи:</strong> {{ Frequency }}
+							</li>
+						</ul>
+					</div>
+
+					<div class="card-actions">
+						<a href="/connection/wiki/cards" class="btn">Вернуться к карточкам</a>
+					</div>
+				</div>
+			</div>
+		</main>
+	</body>
+</html>

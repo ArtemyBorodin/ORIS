@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточки - Колонизаторы</title>
+	<link rel="stylesheet" href="/connection/ColonizersWiki/style.css">
+</head>
+<body>
+	<header>
+		<div class="logo">Колонизаторы Вики</div>
+		<nav>
+			<a href="/connection/ColonizersWiki/index.html">Главная</a>
+			<a href="/connection/wiki/cards">Карточки</a>
+			<a href="/connection/ColonizersWiki/rules.html">Правила</a>
+		</nav>
+		<div class="search-bar">
+			<form action="/connection/wiki/search" method="GET" style="margin: 0;">
+				<input type="text" name="query" placeholder="Поиск...">
+			</form>
+        </div>
+	</header>
+
+	<main>
+		<h1 class="page-title">Все карточки</h1>
+
+		<div class="cards-grid">
+			{% for card in Cards %}
+			<a href="/connection/wiki/card?id={{ Id }}" class="card">
+				<div class="card-img" style="background-color: {{ Color }};"></div>
+				<h3>{{ Name }}</h3>
+				<p>{{ Description }}</p>
+			</a>
+			{% endfor %}
+		</div>
+	</main>
+</body>
+</html>

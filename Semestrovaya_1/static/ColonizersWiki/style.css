@@ -1,0 +1,358 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f1ea; /* Цвет старой бумаги */
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.search-bar input {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    /* Красивый фон-картинка (ты можешь заменить на свою) */
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?q=80&w=1000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #e67e22;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #d35400;
+}
+
+.about {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.about p {
+    line-height: 1.6;
+}
+
+/* Стили для страницы карточек */
+.page-title {
+    text-align: center;
+    margin-top: 40px;
+    color: #2c3e50;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+    display: block;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-img {
+    height: 150px;
+    width: 100%;
+}
+
+.card h3 {
+    padding: 15px 15px 5px;
+    color: #2c3e50;
+}
+
+.card p {
+    padding: 0 15px 15px;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Детальная страница карточки */
+.card-detail-container {
+    display: flex;
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card-detail-img {
+    flex: 1;
+    min-height: 300px;
+}
+
+.card-detail-info {
+    flex: 1;
+    padding: 40px;
+}
+
+.card-detail-info h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.card-detail-info p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 30px;
+}
+.mechanics-list {
+    margin-left: 20px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.mechanics-list li {
+    margin-bottom: 10px;
+}
+
+.about h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* Список широких блоков */
+.info-list {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Расстояние между блоками */
+}
+
+.info-card-horizontal {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    display: flex; /* Выстраиваем картинку и текст в ряд */
+    align-items: flex-start;
+    gap: 25px; /* Расстояние между картинкой и текстом */
+    transition: transform 0.2s;
+}
+
+.info-card-horizontal:hover {
+    transform: translateX(10px); /* Сдвиг вправо при наведении */
+}
+
+.info-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    flex-shrink: 0; /* Запрещаем картинке сжиматься */
+}
+
+.info-text h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.info-text p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.mechanics-list {
+    margin-top: 5px;
+    padding-left: 20px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Дополнительные стили для детальной страницы */
+.card-description {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.card-stats {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.card-stats h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.card-stats ul {
+    list-style-type: none; /* Убираем точки */
+    padding: 0;
+}
+
+.card-stats li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.card-stats li:last-child {
+    border-bottom: none;
+}
+
+.card-actions {
+    text-align: center;
+}
+
+/* Стили для страницы входа */
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.login-container .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+}
+/* Таблица в админке */
+.admin-table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.admin-table th, .admin-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-table th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+.btn-edit, .btn-delete {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+}
+
+.btn-edit { background-color: #f39c12; }
+.btn-delete { background-color: #e74c3c; }

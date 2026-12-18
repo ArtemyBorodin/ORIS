@@ -1,0 +1,4 @@
+{
+  "prefixes": [ "http://127.0.0.1:8888/connection/" ],
+  "connectionString": "Host=localhost;Port=5432;Database=colonizers_wiki;Username=postgres;Password=2007Art05"
+}

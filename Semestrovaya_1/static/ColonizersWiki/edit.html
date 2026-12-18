@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Редактировать карточку</title>
+    <link rel="stylesheet" href="/connection/ColonizersWiki/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Редактирование</div>
+        <nav>
+            <a href="/connection/admin/dashboard">Назад в админку</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="login-container" style="max-width: 600px;">
+            <h1>Изменить карточку</h1>
+            <form method="POST" action="/connection/admin/save">
+                <!-- Скрытое поле для ID -->
+                <input type="hidden" name="id" value="{{ Id }}">
+                
+                <div class="form-group">
+                    <label>Название:</label>
+                    <input type="text" name="name" value="{{ Name }}" required>
+                </div>
+                <div class="form-group">
+                    <label>Описание:</label>
+                    <textarea name="description" rows="3" required>{{ Description }}</textarea>
+                </div>
+                <div class="form-group">
+                    <label>Цвет (HEX):</label>
+                    <input type="text" name="color" value="{{ Color }}" required>
+                </div>
+                <div class="form-group">
+                    <label>Тип:</label>
+                    <input type="text" name="type" value="{{ Type }}">
+                </div>
+                <div class="form-group">
+                    <label>Использование:</label>
+                    <input type="text" name="usage" value="{{ Usage }}">
+                </div>
+                <div class="form-group">
+                    <label>Частота:</label>
+                    <input type="text" name="frequency" value="{{ Frequency }}">
+                </div>
+                
+                <button type="submit" class="btn">Сохранить</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

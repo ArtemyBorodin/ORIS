@@ -1,0 +1,7 @@
+{
+  "Port": 8888,
+  "Path": "connection",
+  "PublicDirectoryPath": "static",
+  "Email": "YOUR_EMAIL@gmail.com",
+  "EmailPassword": "YOUR_APP_PASSWORD"
+}
